@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Yousuf</h1>
+<h1 align="center">Hi 👋, I'm Muhammad Yousuf</h1>
 <h3 align="center">Computer Science Undergraduate | Systems • AI • Networking</h3>
 
 <p align="center">
